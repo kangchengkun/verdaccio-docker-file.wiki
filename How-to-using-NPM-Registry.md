@@ -18,7 +18,7 @@ Choose the packages and install by
 `npm install @kangchengkun/helloworld --save`
 
 ### Publish your own packages to our own registry 
-1. If you are using npmrc to manage accounts on multiple registries, on the command line, switch to the appropriate profile:
+1. If you are using npmrc to [manage accounts on multiple registries](https://docs.npmjs.com/configuring-your-registry-settings-as-an-npm-enterprise-user#using-npmrc-to-manage-multiple-profiles-for-different-registries), on the command line, switch to the appropriate profile:
 
 `npmrc <profile-name>`
 
