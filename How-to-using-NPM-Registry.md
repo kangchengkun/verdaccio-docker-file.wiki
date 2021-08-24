@@ -1,17 +1,17 @@
 ### Install packages from our own registry
 
 #### * You can use a custom registry either by setting it globally for all your projects
-`npm set registry http://7.42.80.220/verdaccio/`
+`npm set registry http://your_host_name/verdaccio/`
 
 
 #### * or by using it in command line as an argument --registry in npm temperary (slightly different in yarn)
 Npm:
 
-`npm install lodash --registry http://7.42.80.220/verdaccio/`
+`npm install lodash --registry http://your_host_name/verdaccio/`
 
 Yarn:
 
-`yarn config set registry http://7.42.80.220/verdaccio/`
+`yarn config set registry http://your_host_name/verdaccio/`
 
 Choose the packages and install by
 
@@ -55,4 +55,4 @@ For a user-scoped package, replace my-username with your username:
 
 `npm publish`
 
-10. To see your private package page, visit `http://7.42.80.220/verdaccio/`, replacing package-name* with the name of your package. Private packages will say private below the package name on the npm website.
+10. To see your private package page, visit `http://your_host_name/verdaccio/`, replacing package-name* with the name of your package. Private packages will say private below the package name on the npm website.
