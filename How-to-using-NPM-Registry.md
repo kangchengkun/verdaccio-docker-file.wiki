@@ -1,17 +1,21 @@
+## Our own registry
+https://xsnl50f416x.pharma.aventis.com:32260/
+
 ### Install packages from our own registry
 
 #### * You can use a custom registry either by setting it globally for all your projects
-`npm set registry http://your_host_name/verdaccio/`
+
+`npm set registry https://xsnl50f416x.pharma.aventis.com:32260/`
 
 
 #### * or by using it in command line as an argument --registry in npm temperary (slightly different in yarn)
 Npm:
 
-`npm install lodash --registry http://your_host_name/verdaccio/`
+`npm install lodash --registry https://xsnl50f416x.pharma.aventis.com:32260/`
 
 Yarn:
 
-`yarn config set registry http://your_host_name/verdaccio/`
+`yarn config set registry https://xsnl50f416x.pharma.aventis.com:32260/`
 
 Choose the packages and install by
 
@@ -33,6 +37,7 @@ Choose the packages and install by
 4. If you are using git to manage your package code, in the package root directory, run the following commands, replacing git-remote-url with the git remote URL for your package:
 
 `git init`
+
 `git remote add origin git://git-remote-url`
 
 5. In the package root directory, run the npm init command and pass the scope to the scope flag:
@@ -55,4 +60,9 @@ For a user-scoped package, replace my-username with your username:
 
 `npm publish`
 
-10. To see your private package page, visit `http://your_host_name/verdaccio/`, replacing package-name* with the name of your package. Private packages will say private below the package name on the npm website.
+10. To see your private package page, visit `https://xsnl50f416x.pharma.aventis.com:32260/`, replacing package-name* with the name of your package. Private packages will say private below the package name on the npm website.
+
+
+### Unpublish/Remove packages
+
+Just run `npm unpublish` command to remove it from registry.
