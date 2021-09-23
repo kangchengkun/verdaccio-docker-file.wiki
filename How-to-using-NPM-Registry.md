@@ -1,21 +1,18 @@
-## Our own registry
-https://xsnl50f416x.pharma.aventis.com:32260/
-
 ### Install packages from our own registry
 
 #### * You can use a custom registry either by setting it globally for all your projects
 
-`npm set registry https://xsnl50f416x.pharma.aventis.com:32260/`
+`npm set registry https://your_registry_address/`
 
 
 #### * or by using it in command line as an argument --registry in npm temperary (slightly different in yarn)
 Npm:
 
-`npm install lodash --registry https://xsnl50f416x.pharma.aventis.com:32260/`
+`npm install lodash --registry https://your_registry_address/`
 
 Yarn:
 
-`yarn config set registry https://xsnl50f416x.pharma.aventis.com:32260/`
+`yarn config set registry https://your_registry_address/`
 
 Choose the packages and install by
 
@@ -60,7 +57,7 @@ For a user-scoped package, replace my-username with your username:
 
 `npm publish`
 
-10. To see your private package page, visit `https://xsnl50f416x.pharma.aventis.com:32260/`, replacing package-name* with the name of your package. Private packages will say private below the package name on the npm website.
+10. To see your private package page, visit `https://your_registry_address/`, replacing package-name* with the name of your package. Private packages will say private below the package name on the npm website.
 
 
 ### Unpublish/Remove packages
